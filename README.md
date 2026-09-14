@@ -92,7 +92,7 @@ My interests include **scalable systems**, **microservices**, **GPU computing**,
 ---
 
 ## 🛠️ Key Projects & Academic Research
-
+- ☁️ Secure Multi-Tier Cloud & Kubernetes Platform (University of Trento): Deployed a multi-tier cloud platform utilizing Kubernetes, container hardening (tmpfs, seccomp, non-root execution), Zero-Trust NetworkPolicies, NGINX Ingress, and dynamic HPA autoscaling.
 - ⚡ **GPU-Accelerated SpMV Benchmarking (University of Trento):** Implemented SpMV on CPU (OpenMP) and GPU (CUDA, cuSPARSE); optimized CUDA kernels via CSR-Vector format for memory coalescence and benchmarked GFLOPS, bandwidth, and cache behavior.
 - 🚕 **NYC Uber Mobility Data Mining (University of Trento):** Analyzed 3.9M+ Uber records using K-Means, Folium, and NetworkX; trained a Random Forest Regressor ($R^2 = 0.854$) to forecast hourly spatial pickup demand.
 - 🌦️ **Weather & Climate Knowledge Graph (University of Trento):** Built an RDF/Turtle Knowledge Graph using iTelos methodology; mapped open data to an OWL ontology using Karma and queried microclimate trends with SPARQL in GraphDB.
