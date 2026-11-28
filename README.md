@@ -20,16 +20,17 @@ through real-time processing and secure communication, up to cloud deployment an
 My interests include **scalable systems**, **microservices**, **GPU computing**, and **data-driven monitoring applications**.
 
 ---
-
-## 🎯 Current Focus & Specializations
-
-- 🌐 Designing **IoT & distributed architectures** based on microservices
-- ⚡ **GPU-Accelerated Computing** & parallel algorithms optimization (CUDA, cuSPARSE, OpenMP)
-- 📡 Building **sensor data pipelines** using MQTT & Arduino
-- 📊 Data mining, machine learning & spatial demand forecasting (Scikit-learn, Pandas, NetworkX)
-- 🧠 Semantic Web & Knowledge Graphs (RDF, SPARQL, GraphDB, Protégé, iTelos, Karma)
-- 🔐 Applying **cyber security principles** to IoT and distributed environments
-- ☁️ Deploying and orchestrating applications with **Docker, Kubernetes & SLURM**
+## 🛠️ Key Projects & Academic Research
+- ⚡ **GPU-Accelerated SpMV Benchmarking (University of Trento):** Implemented SpMV on CPU (OpenMP) and GPU (CUDA, cuSPARSE); optimized CUDA kernels via CSR-Vector format for memory coalescence and benchmarked GFLOPS, bandwidth, and cache behavior. — 🔗 [Repository](https://github.com/Michael-Bernasconi/Sparse-Matrix-Vector-Multiplication)
+- 🖥️ **Parallel Expectation-Maximization Clustering in HPC:** Parallelized the Expectation-Maximization (EM) clustering algorithm for high-performance computing environments, focusing on workload distribution, scalability, and execution speed. — 🔗 [Repository](https://github.com/HPC-2627/ParallelExpectationMaximizationClustering)
+- ☁️ **Fog & Edge / Distributed Systems — Privacy on Wheels:** Explored privacy, data protection, and distributed/edge-fog processing challenges in connected vehicular and mobility systems. — 🔗 [Repository](https://github.com/Michael-Bernasconi/Privacy-on-Wheels-paper)
+- 🚕 **NYC Uber Mobility Data Mining (University of Trento):** Analyzed 3.9M+ Uber records using K-Means, Folium, and NetworkX; trained a Random Forest Regressor ($R^2 = 0.854$) to forecast hourly spatial pickup demand. — 🔗 [Repository](https://github.com/Michael-Bernasconi/UberPickupsDataMining)
+- 🌦️ **Weather & Climate Knowledge Graph (University of Trento):** Built an RDF/Turtle Knowledge Graph using iTelos methodology; mapped open data to an OWL ontology using Karma and queried microclimate trends with SPARQL in GraphDB. — 🔗 [Repository](https://github.com/Michael-Bernasconi/Weather-and-climate-change)
+- 🌡️ **Climate Monitoring System:** Designed and implemented a climate monitoring project focused on environmental data collection, processing, and analysis. — 🔗 [Repository](https://github.com/Michael-Bernasconi/ClimateMonitoring)
+- 🛒 **E-Commerce Proof of Concept (PoC):** Developed a full-stack/web proof-of-concept e-commerce application covering core storefront and transactional workflows. — 🔗 [Repository](https://github.com/Bea-Mike/fcc-ecommerce-poc)
+- 🌐 **Web Developer (Freelance Project):** Designed and deployed a responsive business website ([autofficinaformica.it](https://autofficinaformica.it)) using HTML5, CSS3, and JavaScript. — 🔗 [Repository](https://github.com/Michael-Bernasconi/AutofficinaFormicaWebSite)
+- 🚆 **Curricular Research Intern — TCMS (DISTA - University of Insubria):** Performance and Robustness Analysis of a Microservices-Based System for Distributed Railway Applications. — 🔗 [Repository](https://github.com/Michael-Bernasconi/TCMS)
+- ✈️ **Avionics Assembly Intern (Leonardo S.p.A.):** Assisted with data bus wiring and electronic component integration for the M-346 aircraft.
 
 ---
 
