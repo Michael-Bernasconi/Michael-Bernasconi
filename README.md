@@ -23,14 +23,13 @@ My interests include **scalable systems**, **microservices**, **GPU computing**,
 ## 🛠️ Key Projects & Academic Research
 - ⚡ **[GPU-Accelerated SpMV Benchmarking (University of Trento)](https://github.com/Michael-Bernasconi/Sparse-Matrix-Vector-Multiplication):** Implemented SpMV on CPU (OpenMP) and GPU (CUDA, cuSPARSE); optimized CUDA kernels via CSR-Vector format for memory coalescence and benchmarked GFLOPS, bandwidth, and cache behavior.
 - 🖥️ **[Parallel Expectation-Maximization Clustering in HPC](https://github.com/HPC-2627/ParallelExpectationMaximizationClustering):** Parallelized the Expectation-Maximization (EM) clustering algorithm for high-performance computing environments, focusing on workload distribution, scalability, and execution speed.
+- ☁️ **[Fog, Edge & Cloud Computing E-Commerce Architecture](https://github.com/Bea-Mike/fcc-ecommerce-poc):** Designed and prototyped a distributed e-commerce proof of concept exploring Fog, Edge, and Cloud computing tiers for low-latency processing, workload offloading, and scalable service delivery.
 - 🚕 **[NYC Uber Mobility Data Mining (University of Trento)](https://github.com/Michael-Bernasconi/UberPickupsDataMining):** Analyzed 3.9M+ Uber records using K-Means, Folium, and NetworkX; trained a Random Forest Regressor ($R^2 = 0.854$) to forecast hourly spatial pickup demand.
 - 🌦️ **[Weather & Climate Knowledge Graph (University of Trento)](https://github.com/Michael-Bernasconi/Weather-and-climate-change):** Built an RDF/Turtle Knowledge Graph using iTelos methodology; mapped open data to an OWL ontology using Karma and queried microclimate trends with SPARQL in GraphDB.
 - 🌡️ **[Climate Monitoring System](https://github.com/Michael-Bernasconi/ClimateMonitoring):** Designed and implemented a climate monitoring project focused on environmental data collection, processing, and analysis.
-- 🛒 **[E-Commerce Proof of Concept (PoC)](https://github.com/Bea-Mike/fcc-ecommerce-poc):** Developed a full-stack/web proof-of-concept e-commerce application covering core storefront and transactional workflows.
 - 🌐 **[Web Developer (Freelance Project)](https://github.com/Michael-Bernasconi/AutofficinaFormicaWebSite):** Designed and deployed a responsive business website ([autofficinaformica.it](https://autofficinaformica.it)) using HTML5, CSS3, and JavaScript.
 - 🚆 **[Curricular Research Intern — TCMS (DISTA - University of Insubria)](https://github.com/Michael-Bernasconi/TCMS):** Performance and Robustness Analysis of a Microservices-Based System for Distributed Railway Applications.
 - ✈️ **Avionics Assembly Intern (Leonardo S.p.A.):** Assisted with data bus wiring and electronic component integration for the M-346 aircraft.
-
 ## 💻 Tech Stack
 
 ### Programming Languages & Web
