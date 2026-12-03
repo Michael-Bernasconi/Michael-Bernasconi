@@ -104,18 +104,17 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
 
 ## 📈 GitHub Analytics
 
+<h3 align="center"><a href="https://github.com/Michael-Bernasconi">GitHub Stats</a></h3>
+
 <p align="center">
   <a href="https://github.com/Michael-Bernasconi">
-    <img src="https://github-readme-stats.vercel.app/api?username=Michael-Bernasconi&show_icons=true&theme=tokyonight&hide_border=true" alt="Michael Bernasconi's GitHub Stats" />
-  </a>
-  <a href="https://github.com/Michael-Bernasconi">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Michael-Bernasconi&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Michael-Bernasconi&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Most Used Languages" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://git.io/streak-stats">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Michael-Bernasconi&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Michael-Bernasconi&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
   </a>
 </p>
 
