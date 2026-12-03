@@ -102,24 +102,6 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
 
 ---
 
-## 📈 GitHub Analytics
-
-<h3 align="center"><a href="https://github.com/Michael-Bernasconi">GitHub Stats</a></h3>
-
-<p align="center">
-  <a href="https://github.com/Michael-Bernasconi">
-    <img src="github-stats-langs.svg" alt="Most Used Languages" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Michael-Bernasconi&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
-  </a>
-</p>
-
----
-
 ## 🤝 Let's Connect
 
 - 📄 **Curriculum Vitae:** [github.com/Michael-Bernasconi/CV](https://github.com/Michael-Bernasconi/CV)
