@@ -1,5 +1,5 @@
 <h1 align="center">👋 Hi, I'm Michael Bernasconi</h1>
-<h3 align="center">IoT Systems • Data Analysis • Cyber Security • High-Performance Computing</h3>
+<h3 align="center">High-Performance Computing • GPU Computing • Fog and Cloud Computing • Data Analysis • Cyber Security • IoT Systems</h3>
 
 <p align="center">
   <a href="https://github.com/Michael-Bernasconi/CV">
