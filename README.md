@@ -10,14 +10,9 @@
 ---
 
 ## 🚀 About Me
+I'm a Computer Science Master's student at the University of Trento, primarily focused on high-performance computing (HPC) and GPU computing, with additional interests in cyber security for distributed systems, scalable architectures, and microservices.
 
-I'm a **Computer Science Master's student** at the **University of Trento**,  
-with a strong focus on **Internet of Things (IoT)**, **data analysis from sensor networks**,  
-**high-performance computing (HPC/GPU)**, and **cyber security for distributed systems**.
-
-I am passionate about designing **end-to-end IoT architectures**, starting from data collection at the edge,  
-through real-time processing and secure communication, up to cloud deployment and visualization.  
-My interests include **scalable systems**, **microservices**, **GPU computing**, and **data-driven monitoring applications**.
+My work centers on compute-intensive workloads, parallel processing, and data-driven monitoring applications, spanning from low-level sensor data pipelines and edge-to-cloud architectures up to real-time analysis and visualization.
 
 ---
 ## 🛠️ Key Projects & Academic Research
