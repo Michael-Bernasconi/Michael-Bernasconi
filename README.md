@@ -45,9 +45,9 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![OpenMP](https://img.shields.io/badge/OpenMP-5C2D91?style=for-the-badge&logoColor=white)
-![NetworkX](https://img.shields.io/badge/NetworkX-000000?style=for-the-badge&logoColor=white)
-![Folium](https://img.shields.io/badge/Folium-77B829?style=for-the-badge&logoColor=white)
+![OpenMP](https://img.shields.io/badge/OpenMP-5C2D91?style=for-the-badge&logo=openmp&logoColor=white)
+![NetworkX](https://img.shields.io/badge/NetworkX-000000?style=for-the-badge&logo=networkx&logoColor=white)
+![Folium](https://img.shields.io/badge/Folium-77B829?style=for-the-badge&logo=folium&logoColor=white)
 
 ---
 
@@ -62,7 +62,7 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![GraphDB](https://img.shields.io/badge/GraphDB-226B9D?style=for-the-badge&logoColor=white)
+![GraphDB](https://img.shields.io/badge/GraphDB-226B9D?style=for-the-badge&logo=graphdb&logoColor=white)
 ![SPARQL](https://img.shields.io/badge/SPARQL-005A9C?style=for-the-badge&logo=sparql&logoColor=white)
 
 ---
@@ -73,7 +73,7 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![SLURM](https://img.shields.io/badge/SLURM-1B365D?style=for-the-badge&logoColor=white)
+![SLURM](https://img.shields.io/badge/SLURM-1B365D?style=for-the-badge&logo=slurm&logoColor=white)
 
 ---
 
@@ -108,7 +108,7 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
 
 <p align="center">
   <a href="https://github.com/Michael-Bernasconi">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Michael-Bernasconi&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Most Used Languages" />
+    <img src="github-stats-langs.svg" alt="Most Used Languages" />
   </a>
 </p>
 
