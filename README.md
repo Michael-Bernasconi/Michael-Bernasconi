@@ -5,6 +5,9 @@
   <a href="https://github.com/Michael-Bernasconi/CV">
     <img src="https://img.shields.io/badge/📄_Curriculum_Vitae-View_%26_Download-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Curriculum Vitae Repository">
   </a>
+  <a href="https://linkedin.com/in/michael-bernasconi/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
 </p>
 
 ---
@@ -95,7 +98,7 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
 ## 🌐 Languages & Soft Skills
 
 - 🇮🇹 **Italian:** Native speaker
-- 🇬🇧 **English:** B2 IELTS (Writing & Speaking)
+- 🇬🇧 **English:** B2
 - 🧠 **Soft Skills:** Problem Solving, Teamwork, Initiative, Working under tight deadlines
 
 ---
