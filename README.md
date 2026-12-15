@@ -32,46 +32,51 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
 
 ## 💻 Tech Stack
 
-### Programming Languages & Web
+### Programming Languages
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,react,html,css" alt="Languages & Web" />
-  <img src="https://cdn.simpleicons.org/nvidia/76B900" width="48" height="48" title="CUDA / cuSPARSE" alt="CUDA & cuSPARSE" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,py" alt="Programming Languages" />
+  <img src="https://img.shields.io/badge/-CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" height="48" alt="CUDA & cuSPARSE" />
+</p>
+
+### Web Technologies
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,react,html,css" alt="Web Technologies" />
 </p>
 
 ### Data Science, HPC & AI
 <p align="left">
   <img src="https://skillicons.dev/icons?i=pytorch,sklearn" alt="PyTorch & Scikit-Learn" />
-  <img src="https://cdn.simpleicons.org/pandas/150458" width="48" height="48" title="Pandas" alt="Pandas" />
-  <img src="https://cdn.simpleicons.org/numpy/013243" width="48" height="48" title="NumPy" alt="NumPy" />
-  <img src="https://cdn.simpleicons.org/openmp/5C2D91" width="48" height="48" title="OpenMP" alt="OpenMP" />
-  <img src="https://cdn.simpleicons.org/networkx/2C7FB8" width="48" height="48" title="NetworkX" alt="NetworkX" />
-  <img src="https://cdn.simpleicons.org/folium/77B829" width="48" height="48" title="Folium" alt="Folium" />
+  <img src="https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="48" alt="Pandas" />
+  <img src="https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="48" alt="NumPy" />
+  <img src="https://img.shields.io/badge/-OpenMP-5C2D91?style=for-the-badge&logo=cplusplus&logoColor=white" height="48" alt="OpenMP" />
+  <img src="https://img.shields.io/badge/-NetworkX-2C7FB8?style=for-the-badge&logo=python&logoColor=white" height="48" alt="NetworkX" />
+  <img src="https://img.shields.io/badge/-Folium-77B829?style=for-the-badge&logo=leaflet&logoColor=white" height="48" alt="Folium" />
 </p>
 
 ### IoT, Embedded Systems & Communication
 <p align="left">
   <img src="https://skillicons.dev/icons?i=arduino" alt="Arduino" />
-  <img src="https://cdn.simpleicons.org/mqtt/660066" width="48" height="48" title="MQTT" alt="MQTT" />
-  <img src="https://cdn.simpleicons.org/nodered/8F0000" width="48" height="48" title="Node-RED" alt="Node-RED" />
+  <img src="https://img.shields.io/badge/-MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" height="48" alt="MQTT" />
+  <img src="https://img.shields.io/badge/-Node--RED-8F0000?style=for-the-badge&logo=nodered&logoColor=white" height="48" alt="Node-RED" />
 </p>
 
 ### Data, Databases & Semantic Web
 <p align="left">
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="Databases" />
-  <img src="https://cdn.simpleicons.org/ontotext/226B9D" width="48" height="48" title="GraphDB" alt="GraphDB" />
-  <img src="https://cdn.simpleicons.org/w3c/005A9C" width="48" height="48" title="SPARQL / RDF" alt="SPARQL" />
+  <img src="https://img.shields.io/badge/-GraphDB-226B9D?style=for-the-badge&logo=databricks&logoColor=white" height="48" alt="GraphDB" />
+  <img src="https://img.shields.io/badge/-SPARQL-005A9C?style=for-the-badge&logo=graphql&logoColor=white" height="48" alt="SPARQL" />
 </p>
 
 ### Cloud, DevOps & Platforms
 <p align="left">
   <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,git,github" alt="Cloud & DevOps" />
-  <img src="https://cdn.simpleicons.org/slurm/1B365D" width="48" height="48" title="SLURM" alt="SLURM" />
+  <img src="https://img.shields.io/badge/-SLURM-1B365D?style=for-the-badge&logo=linux&logoColor=white" height="48" alt="SLURM" />
 </p>
 
 ### Tools & Ontology Modeling
 <p align="left">
-  <img src="https://img.shields.io/badge/Protégé-0073B1?style=flat-square&logo=protege&logoColor=white" height="32" alt="Protégé" />
-  <img src="https://img.shields.io/badge/Karma-DD0000?style=flat-square&logo=karma&logoColor=white" height="32" alt="Karma" />
+  <img src="https://img.shields.io/badge/-Protégé-0073B1?style=for-the-badge&logo=semanticweb&logoColor=white" height="42" alt="Protégé" />
+  <img src="https://img.shields.io/badge/-Karma-DD0000?style=for-the-badge&logo=apache&logoColor=white" height="42" alt="Karma" />
 </p>
 
 ---
@@ -98,13 +103,4 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
 ## 🤝 Let's Connect
 
 - 📄 **Curriculum Vitae:** [github.com/Michael-Bernasconi/CV](https://github.com/Michael-Bernasconi/CV)
-- 📞 **Phone:** +39 3479790101
-- 📧 **Email:** [michael.bernasconi@hotmail.com](mailto:michael.bernasconi@hotmail.com)
-- 👔 **LinkedIn:** [linkedin.com/in/michael-bernasconi/](https://linkedin.com/in/michael-bernasconi/)
-- 🐙 **GitHub:** [github.com/Michael-Bernasconi](https://github.com/Michael-Bernasconi)
-
----
-
-<p align="center">
-  <em>"The only way to do great work is to love what you do"</em> – Steve Jobs
-</p>
+- 📞 **Phone:** +39 3479
