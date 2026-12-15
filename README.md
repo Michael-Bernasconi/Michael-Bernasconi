@@ -103,4 +103,13 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
 ## 🤝 Let's Connect
 
 - 📄 **Curriculum Vitae:** [github.com/Michael-Bernasconi/CV](https://github.com/Michael-Bernasconi/CV)
-- 📞 **Phone:** +39 3479
+- 📞 **Phone:** +39 3479790101
+- 📧 **Email:** [michael.bernasconi@hotmail.com](mailto:michael.bernasconi@hotmail.com)
+- 👔 **LinkedIn:** [linkedin.com/in/michael-bernasconi/](https://linkedin.com/in/michael-bernasconi/)
+- 🐙 **GitHub:** [github.com/Michael-Bernasconi](https://github.com/Michael-Bernasconi)
+
+---
+
+<p align="center">
+  <em>"The only way to do great work is to love what you do"</em> – Steve Jobs
+</p>
