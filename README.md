@@ -15,6 +15,7 @@ I'm a Computer Science Master's student at the University of Trento, primarily f
 My work centers on compute-intensive workloads, parallel processing, and data-driven monitoring applications, spanning from low-level sensor data pipelines and edge-to-cloud architectures up to real-time analysis and visualization.
 
 ---
+
 ## 🛠️ Key Projects & Academic Research
 - ⚡ **[GPU-Accelerated SpMV Benchmarking](https://github.com/Michael-Bernasconi/Sparse-Matrix-Vector-Multiplication):** Implemented SpMV on CPU (OpenMP) and GPU (CUDA, cuSPARSE); optimized CUDA kernels via CSR-Vector format for memory coalescence and benchmarked GFLOPS, bandwidth, and cache behavior.
 - 🖥️ **[Parallel Expectation-Maximization Clustering in HPC](https://github.com/HPC-2627/ParallelExpectationMaximizationClustering):** Parallelized the Expectation-Maximization (EM) clustering algorithm for high-performance computing environments, focusing on workload distribution, scalability, and execution speed.
@@ -26,61 +27,52 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
 - 🌐 **[Web Developer (Freelance Project)](https://github.com/Michael-Bernasconi/AutofficinaFormicaWebSite):** Designed and deployed a responsive business website ([autofficinaformica.it](https://autofficinaformica.it)) using HTML5, CSS3, and JavaScript.
 - 🚆 **[Curricular Research Intern — TCMS (DISTA - University of Insubria)](https://github.com/Michael-Bernasconi/TCMS):** Performance and Robustness Analysis of a Microservices-Based System for Distributed Railway Applications.
 - ✈️ **Avionics Assembly Intern (Leonardo S.p.A.):** Assisted with data bus wiring and electronic component integration for the M-346 aircraft.
+
+---
+
 ## 💻 Tech Stack
 
 ### Programming Languages & Web
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![cuSPARSE](https://img.shields.io/badge/cuSPARSE-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
----
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,react,html,css" alt="Languages & Web" />
+  <img src="https://cdn.simpleicons.org/nvidia/76B900" width="48" height="48" title="CUDA / cuSPARSE" alt="CUDA & cuSPARSE" />
+</p>
 
 ### Data Science, HPC & AI
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![OpenMP](https://img.shields.io/badge/OpenMP-5C2D91?style=for-the-badge&logo=openmp&logoColor=white)
-![NetworkX](https://img.shields.io/badge/NetworkX-000000?style=for-the-badge&logo=networkx&logoColor=white)
-![Folium](https://img.shields.io/badge/Folium-77B829?style=for-the-badge&logo=folium&logoColor=white)
-
----
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn" alt="PyTorch & Scikit-Learn" />
+  <img src="https://cdn.simpleicons.org/pandas/150458" width="48" height="48" title="Pandas" alt="Pandas" />
+  <img src="https://cdn.simpleicons.org/numpy/013243" width="48" height="48" title="NumPy" alt="NumPy" />
+  <img src="https://cdn.simpleicons.org/openmp/5C2D91" width="48" height="48" title="OpenMP" alt="OpenMP" />
+  <img src="https://cdn.simpleicons.org/networkx/2C7FB8" width="48" height="48" title="NetworkX" alt="NetworkX" />
+  <img src="https://cdn.simpleicons.org/folium/77B829" width="48" height="48" title="Folium" alt="Folium" />
+</p>
 
 ### IoT, Embedded Systems & Communication
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-FF6F00?style=for-the-badge&logo=mqtt&logoColor=white)
-![Node-RED](https://img.shields.io/badge/Node--RED-FF0000?style=for-the-badge&logo=node-red&logoColor=white)
-
----
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=arduino" alt="Arduino" />
+  <img src="https://cdn.simpleicons.org/mqtt/660066" width="48" height="48" title="MQTT" alt="MQTT" />
+  <img src="https://cdn.simpleicons.org/nodered/8F0000" width="48" height="48" title="Node-RED" alt="Node-RED" />
+</p>
 
 ### Data, Databases & Semantic Web
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![GraphDB](https://img.shields.io/badge/GraphDB-226B9D?style=for-the-badge&logo=graphdb&logoColor=white)
-![SPARQL](https://img.shields.io/badge/SPARQL-005A9C?style=for-the-badge&logo=sparql&logoColor=white)
-
----
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="Databases" />
+  <img src="https://cdn.simpleicons.org/ontotext/226B9D" width="48" height="48" title="GraphDB" alt="GraphDB" />
+  <img src="https://cdn.simpleicons.org/w3c/005A9C" width="48" height="48" title="SPARQL / RDF" alt="SPARQL" />
+</p>
 
 ### Cloud, DevOps & Platforms
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![SLURM](https://img.shields.io/badge/SLURM-1B365D?style=for-the-badge&logo=slurm&logoColor=white)
-
----
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,git,github" alt="Cloud & DevOps" />
+  <img src="https://cdn.simpleicons.org/slurm/1B365D" width="48" height="48" title="SLURM" alt="SLURM" />
+</p>
 
 ### Tools & Ontology Modeling
-![Protegé](https://img.shields.io/badge/Protegé-0073B1?style=for-the-badge&logo=protege&logoColor=white)
-![Karma](https://img.shields.io/badge/Karma-DD0000?style=for-the-badge&logo=karma&logoColor=white)
+<p align="left">
+  <img src="https://img.shields.io/badge/Protégé-0073B1?style=flat-square&logo=protege&logoColor=white" height="32" alt="Protégé" />
+  <img src="https://img.shields.io/badge/Karma-DD0000?style=flat-square&logo=karma&logoColor=white" height="32" alt="Karma" />
+</p>
 
 ---
 
