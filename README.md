@@ -84,7 +84,7 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
 
 ---
 
-## 🎓 Education
+## Education
 
 - **Master's degree in Computer Science** | University of Trento *(2025 – Present)*  
   *Relevant Coursework:* Data Mining, GPU Computing, Cloud/Fog Computing, Cyber Security, Data Analytics, Distributed Systems.
