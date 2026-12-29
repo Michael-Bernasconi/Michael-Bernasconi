@@ -12,14 +12,14 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 I'm a Computer Science Master's student at the University of Trento, primarily focused on high-performance computing (HPC) and GPU computing, with additional interests in cyber security for distributed systems, scalable architectures, and microservices.
 
 My work centers on compute-intensive workloads, parallel processing, and data-driven monitoring applications, spanning from low-level sensor data pipelines and edge-to-cloud architectures up to real-time analysis and visualization.
 
 ---
 
-## 🛠️ Key Projects & Academic Research
+## Key Projects & Academic Research
 - ⚡ **[GPU-Accelerated SpMV Benchmarking](https://github.com/Michael-Bernasconi/Sparse-Matrix-Vector-Multiplication):** Implemented SpMV on CPU (OpenMP) and GPU (CUDA, cuSPARSE); optimized CUDA kernels via CSR-Vector format for memory coalescence and benchmarked GFLOPS, bandwidth, and cache behavior.
 - 🖥️ **[Parallel Expectation-Maximization Clustering in HPC](https://github.com/HPC-2627/ParallelExpectationMaximizationClustering):** Parallelized the Expectation-Maximization (EM) clustering algorithm for high-performance computing environments, focusing on workload distribution, scalability, and execution speed.
 - ☁️ **[Fog, Edge & Cloud Computing E-Commerce Architecture](https://github.com/Bea-Mike/fcc-ecommerce-poc):** Designed and prototyped a distributed e-commerce proof of concept exploring Fog, Edge, and Cloud computing tiers for low-latency processing, workload offloading, and scalable service delivery.
@@ -33,7 +33,7 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
 ### Programming Languages
 <p align="left">
@@ -95,7 +95,7 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
 
 ---
 
-## 🌐 Languages & Soft Skills
+## Languages & Soft Skills
 
 - 🇮🇹 **Italian:** Native speaker
 - 🇬🇧 **English:** B2
@@ -103,7 +103,7 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
 - 📄 **Curriculum Vitae:** [github.com/Michael-Bernasconi/CV](https://github.com/Michael-Bernasconi/CV)
 - 📞 **Phone:** +39 3479790101
