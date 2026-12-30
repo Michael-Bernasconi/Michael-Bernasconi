@@ -132,7 +132,7 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
 
 **Relevant Coursework**
 
-- **Master's:** Data Mining, GPU Computing, Cloud/Fog Computing, Cyber Security, Data Analytics, Distributed Systems.
+- **Master's:** GPU Computing, High Performance Computing (HPC), Cloud/Fog Computing, Cyber Security, DeepFake Security, Data Analytics, Distributed Systems.
 - **Bachelor's:** Databases, Software Engineering, Operating Systems, Cybersecurity, IoT, Networks.
 - **High School:** Electronics, Automata Systems, Electronic System Design, Robotics.
 
