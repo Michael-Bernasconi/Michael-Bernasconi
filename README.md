@@ -17,13 +17,13 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 I'm a **Computer Science Master's student at the University of Trento**, primarily focused on **High-Performance Computing (HPC) and GPU Computing**, with additional interests in cyber security for distributed systems, scalable architectures, and microservices.
 
 My work centers on compute-intensive workloads, parallel processing, and data-driven monitoring applications, spanning from low-level sensor data pipelines and edge-to-cloud architectures up to real-time analysis and visualization.
 
-## 🚀 Key Projects & Academic Research
+## Key Projects & Academic Research
 
 - ⚡ **[GPU-Accelerated SpMV Benchmarking](https://github.com/Michael-Bernasconi/Sparse-Matrix-Vector-Multiplication):** Implemented SpMV on CPU (OpenMP) and GPU (CUDA, cuSPARSE); optimized CUDA kernels via CSR-Vector format for memory coalescence and benchmarked GFLOPS, bandwidth, and cache behavior.
 - 🖥️ **[Parallel Expectation-Maximization Clustering in HPC](https://github.com/HPC-2627/ParallelExpectationMaximizationClustering):** Parallelized the Expectation-Maximization (EM) clustering algorithm for high-performance computing environments, focusing on workload distribution, scalability, and execution speed.
@@ -47,7 +47,7 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
   </thead>
   <tbody>
     <tr>
-      <td><b>💻 Programming Languages</b></td>
+      <td><b> Programming Languages</b></td>
       <td>
         <img height="28" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
         <img height="28" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
@@ -56,7 +56,7 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
       </td>
     </tr>
     <tr>
-      <td><b>⚡ HPC & GPU Computing</b></td>
+      <td><b> HPC & GPU Computing</b></td>
       <td>
         <img height="28" src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA">
         <img height="28" src="https://img.shields.io/badge/cuSPARSE-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="cuSPARSE">
@@ -65,7 +65,7 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
       </td>
     </tr>
     <tr>
-      <td><b>🧠 Data Science & AI</b></td>
+      <td><b> Data Science & AI</b></td>
       <td>
         <img height="28" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
         <img height="28" src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn">
@@ -76,7 +76,7 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
       </td>
     </tr>
     <tr>
-      <td><b>🌐 Web Technologies</b></td>
+      <td><b> Web Technologies</b></td>
       <td>
         <img height="28" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
         <img height="28" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
@@ -85,7 +85,7 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
       </td>
     </tr>
     <tr>
-      <td><b>📡 IoT & Embedded Systems</b></td>
+      <td><b> IoT & Embedded Systems</b></td>
       <td>
         <img height="28" src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
         <img height="28" src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT">
@@ -93,7 +93,7 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
       </td>
     </tr>
     <tr>
-      <td><b>🗄️ Databases & Semantic Web</b></td>
+      <td><b> Databases & Semantic Web</b></td>
       <td>
         <img height="28" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
         <img height="28" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
@@ -103,7 +103,7 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
       </td>
     </tr>
     <tr>
-      <td><b>☁️ Cloud, DevOps & Platforms</b></td>
+      <td><b> Cloud, DevOps & Platforms</b></td>
       <td>
         <img height="28" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
         <img height="28" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
@@ -113,7 +113,7 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
       </td>
     </tr>
     <tr>
-      <td><b>🔧 Ontology Modeling & Tools</b></td>
+      <td><b> Ontology Modeling & Tools</b></td>
       <td>
         <img height="28" src="https://img.shields.io/badge/Prot%C3%A9g%C3%A9-0073B1?style=for-the-badge" alt="Protégé">
         <img height="28" src="https://img.shields.io/badge/Karma-DD0000?style=for-the-badge" alt="Karma">
@@ -122,7 +122,7 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
   </tbody>
 </table>
 
-## 🎓 Education
+## Education
 
 | Degree | Institution | Period | Grade |
 | :--- | :--- | :---: | :---: |
@@ -136,13 +136,13 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
 - **Bachelor's:** Databases, Software Engineering, Operating Systems, Cybersecurity, IoT, Networks.
 - **High School:** Electronics, Automata Systems, Electronic System Design, Robotics.
 
-## 🌍 Languages & Soft Skills
+## Languages & Soft Skills
 
 **Languages:** 🇮🇹 Italian — Native speaker | 🇬🇧 English — B2
 
 **Soft Skills:** Problem Solving • Teamwork • Initiative • Working under tight deadlines
 
-## 🤝 Let's Connect
+## Let's Connect
 
 <p align="center">
   <a href="https://github.com/Michael-Bernasconi/CV">
