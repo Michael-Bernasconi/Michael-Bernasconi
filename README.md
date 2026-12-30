@@ -36,7 +36,7 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
 - 🚆 **[Curricular Research Intern — TCMS (DISTA - University of Insubria)](https://github.com/Michael-Bernasconi/TCMS):** Performance and Robustness Analysis of a Microservices-Based System for Distributed Railway Applications.
 - ✈️ **Avionics Assembly Intern (Leonardo S.p.A.):** Assisted with data bus wiring and electronic component integration for the M-346 aircraft.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <table>
   <thead>
@@ -138,7 +138,7 @@ My work centers on compute-intensive workloads, parallel processing, and data-dr
 
 ## Languages & Soft Skills
 
-**Languages:** 🇮🇹 Italian — Native speaker | 🇬🇧 English — B2
+**Languages:** 🇮🇹 Italian — Native speaker | 🇬🇧 English — professional proficiency
 
 **Soft Skills:** Problem Solving • Teamwork • Initiative • Working under tight deadlines
 
